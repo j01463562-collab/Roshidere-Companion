@@ -1,0 +1,356 @@
+# Picture credits
+
+All pictures belong to their artists and publishers. They are bundled for your own private play. Please do not post this folder publicly without asking them.
+
+- *Alya Sometimes Hides Her Feelings in Russian* by SunSunSun, illustrated by Momoco (Kadokawa). Manga by Saho Tenamachi. Anime by Doga Kobo. Pictures marked as wiki files come from roshidere.fandom.com.
+- Fan art and background art was found through safebooru.org, where every picture used is rated general.
+- The city map and the coast and mountains map were drawn for this extension.
+- The campus map is the anime's own aerial view of the academy.
+
+## Characters
+
+- alya_uniform.webp: Alisa Design S1.png · https://roshidere.fandom.com/wiki/File:Alisa_Design_S1.png
+- alya_v1.webp: Light Novel Volume 1 Cover (Clean).png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_1_Cover_%28Clean%29.png
+- alya_v1b.webp: Light Novel Volume 1 Epilogue Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_1_Epilogue_Illustration.png
+- alya_v2.webp: Light Novel Volume 2 Epilogue Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_2_Epilogue_Illustration.png
+- alya_v2b.webp: Light Novel Volume 2 Chapter 3 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_2_Chapter_3_Illustration.png
+- alya_date.webp: skyrail · https://safebooru.org/index.php?page=post&s=view&id=5358293 · https://i.pximg.net/img-original/img/2024/08/31/12/00/10/121994614_p0.jpg
+- alya_v3.webp: Light Novel Volume 3 Cover (Clean).png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_3_Cover_%28Clean%29.png
+- alya_v3b.webp: Light Novel Volume 3 Chapter 4 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_3_Chapter_4_Illustration.png
+- alya_yukata.webp: Light Novel Volume 4 Cover (Clean).png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_4_Cover_%28Clean%29.png
+- alya_v4.webp: Light Novel Volume 4.5 Chapter 13 Illustration (Partial).png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_4.5_Chapter_13_Illustration_%28Partial%29.png
+- alya_summer.webp: Alisa Kujou Character Visual 2.png · https://roshidere.fandom.com/wiki/File:Alisa_Kujou_Character_Visual_2.png
+- alya_v5.webp: Light Novel Volume 5 Cover (Clean).png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_5_Cover_%28Clean%29.png
+- alya_v5b.webp: Light Novel Volume 5 Chapter 10 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_5_Chapter_10_Illustration.png
+- alya_elf.webp: Light Novel Volume 6 Chapter 1 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_6_Chapter_1_Illustration.png
+- alya_stage.webp: Light Novel Volume 6 Cover (Clean).png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_6_Cover_%28Clean%29.png
+- alya_v6.webp: Light Novel Volume 6 Epilogue Illustration (Partial).png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_6_Epilogue_Illustration_%28Partial%29.png
+- alya_v7.webp: Light Novel Volume 7 Chapter 4 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_7_Chapter_4_Illustration.png
+- alya_v8.webp: Light Novel Volume 8 Cover (Clean).png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_8_Cover_%28Clean%29.png
+- alya_v8b.webp: Light Novel Volume 8 Chapter 9 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_8_Chapter_9_Illustration.png
+- alya_v9.webp: Light Novel Volume 9 Chapter 6 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_9_Chapter_6_Illustration.png
+- alya_v9b.webp: Light Novel Volume 9 Chapter 1 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_9_Chapter_1_Illustration.png
+- alya_v95.webp: Light Novel Volume 9.5 Vol3 SS2 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_9.5_Vol3_SS2_Illustration.png
+- alya_v10.webp: Light Novel Volume 10 Color Illustration 1.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_10_Color_Illustration_1.png
+- alya_v10b.webp: Light Novel Volume 10 Chapter 4 Illustration 2.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_10_Chapter_4_Illustration_2.png
+- alya_v11.webp: Light Novel Volume 11 Chapter 7 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_11_Chapter_7_Illustration.png
+- alya_v12.webp: Light Novel Volume 12 Chapter 1 Illustration 2.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_12_Chapter_1_Illustration_2.png
+- alya_v12b.webp: Light Novel Volume 12 Chapter 6 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_12_Chapter_6_Illustration.png
+- alya_casual.webp: Puzzle Party! Alisa's Casual Clothing Visual.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Alisa%27s_Casual_Clothing_Visual.png
+- alya_casual2.webp: Puzzle Party! Alisa's Special Visual.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Alisa%27s_Special_Visual.png
+- alya_coat.webp: Roshidere Christmas Visual 2024.png · https://roshidere.fandom.com/wiki/File:Roshidere_Christmas_Visual_2024.png
+- alya_kimono.webp: Roshidere New Year Visual 2024.png · https://roshidere.fandom.com/wiki/File:Roshidere_New_Year_Visual_2024.png
+- alya_birthday.webp: Alya's Birthday Visual 2023.png · https://roshidere.fandom.com/wiki/File:Alya%27s_Birthday_Visual_2023.png
+- alya_sakura.webp: seungju lee · https://safebooru.org/index.php?page=post&s=view&id=5145459 · https://twitter.com/shot_z_/status/1825106844119183775
+- alya_cafe.webp: gabiran · https://safebooru.org/index.php?page=post&s=view&id=4024363 · https://i.pximg.net/img-original/img/2022/05/26/00/00/05/98602845_p0.jpg
+- alya_anime.webp: Episode 12 Preview 8.png · https://roshidere.fandom.com/wiki/File:Episode_12_Preview_8.png
+- alya_middle.webp: Episode 3 Preview 3.png · https://roshidere.fandom.com/wiki/File:Episode_3_Preview_3.png
+- alya_beret.webp: Manga Volume 6 Cover (Clean).png · https://roshidere.fandom.com/wiki/File:Manga_Volume_6_Cover_%28Clean%29.png
+- maria_uniform.webp: Maria Design S1.png · https://roshidere.fandom.com/wiki/File:Maria_Design_S1.png
+- maria_v1.webp: Light Novel Volume 1 Chapter 8 Illustration 1.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_1_Chapter_8_Illustration_1.png
+- maria_v2.webp: Light Novel Volume 2 Color Illustration 2.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_2_Color_Illustration_2.png
+- maria_v2b.webp: Light Novel Volume 2 Chapter 6 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_2_Chapter_6_Illustration.png
+- maria_anime.webp: Episode 7 Preview 7.png · https://roshidere.fandom.com/wiki/File:Episode_7_Preview_7.png
+- maria_v3.webp: Light Novel Volume 3 Chapter 5 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_3_Chapter_5_Illustration.png
+- maria_v45.webp: Light Novel Volume 4.5 Cover (Clean).png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_4.5_Cover_%28Clean%29.png
+- maria_summer.webp: Maria Kujou Character Visual 2.png · https://roshidere.fandom.com/wiki/File:Maria_Kujou_Character_Visual_2.png
+- maria_v5.webp: Light Novel Volume 5 Chapter 8 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_5_Chapter_8_Illustration.png
+- maria_v6.webp: Light Novel Volume 6 Chapter 5 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_6_Chapter_5_Illustration.png
+- maria_v6b.webp: Light Novel Volume 6 Chapter 2 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_6_Chapter_2_Illustration.png
+- maria_v6c.webp: Light Novel Volume 6 Color Illustration 2.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_6_Color_Illustration_2.png
+- maria_v7.webp: Light Novel Volume 7 Chapter 1 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_7_Chapter_1_Illustration.png
+- maria_v7pe.webp: Light Novel Volume 7 Cover (Clean).png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_7_Cover_%28Clean%29.png
+- maria_v9.webp: Light Novel Volume 9 Chapter 8 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_9_Chapter_8_Illustration.png
+- maria_v10.webp: Light Novel Volume 10 Chapter 8 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_10_Chapter_8_Illustration.png
+- maria_v11.webp: Light Novel Volume 11 Color Illustration 2.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_11_Color_Illustration_2.png
+- maria_v12.webp: Light Novel Volume 12 Cover (Clean).png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_12_Cover_%28Clean%29.png
+- maria_casual.webp: Puzzle Party! Maria's Casual Clothing Visual 2.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Maria%27s_Casual_Clothing_Visual_2.png
+- maria_casual2.webp: Puzzle Party! Maria's Casual Clothing Visual.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Maria%27s_Casual_Clothing_Visual.png
+- maria_home.webp: Episode 3 Preview 1.png · https://roshidere.fandom.com/wiki/File:Episode_3_Preview_1.png
+- maria_pe.webp: Episode 5 Preview 7.png · https://roshidere.fandom.com/wiki/File:Episode_5_Preview_7.png
+- maria_yukata.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=7026526 · https://x.com/roshidere/status/2085199197167382997
+- maria_coat.webp: Roshidere Christmas Visual 2024.png · https://roshidere.fandom.com/wiki/File:Roshidere_Christmas_Visual_2024.png
+- maria_birthday.webp: Alya's Birthday Visual 2023.png · https://roshidere.fandom.com/wiki/File:Alya%27s_Birthday_Visual_2023.png
+- maria_fan.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=5592242 · https://i.pximg.net/img-original/img/2025/02/25/12/23/24/127614335_p0.jpg
+- yuki_uniform.webp: Yuki Design S1.png · https://roshidere.fandom.com/wiki/File:Yuki_Design_S1.png
+- yuki_v1.webp: Light Novel Volume 1 Chapter 2 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_1_Chapter_2_Illustration.png
+- yuki_anime.webp: Episode 9 Preview 5.png · https://roshidere.fandom.com/wiki/File:Episode_9_Preview_5.png
+- yuki_v2.webp: Light Novel Volume 2 Chapter 5 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_2_Chapter_5_Illustration.png
+- yuki_v3.webp: Light Novel Volume 3 Chapter 7 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_3_Chapter_7_Illustration.png
+- yuki_v3b.webp: Light Novel Volume 3 Chapter 2 Illustration 2.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_3_Chapter_2_Illustration_2.png
+- yuki_yukata.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=7025448 · https://x.com/roshidere/status/2084836795225608469
+- yuki_summer.webp: Yuki Suou Character Visual 2.png · https://roshidere.fandom.com/wiki/File:Yuki_Suou_Character_Visual_2.png
+- yuki_v5.webp: Light Novel Volume 5 Chapter 7 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_5_Chapter_7_Illustration.png
+- yuki_v8.webp: Light Novel Volume 8 Chapter 2 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_8_Chapter_2_Illustration.png
+- yuki_v9.webp: Light Novel Volume 9 Cover (Clean).png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_9_Cover_%28Clean%29.png
+- yuki_v95.webp: Light Novel Volume 9.5 Vol1 SS2 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_9.5_Vol1_SS2_Illustration.png
+- yuki_v11.webp: Light Novel Volume 11 Color Illustration 1.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_11_Color_Illustration_1.png
+- yuki_v12.webp: Light Novel Volume 12 Chapter 7 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_12_Chapter_7_Illustration.png
+- yuki_casual.webp: Puzzle Party! Yuki's Casual Clothing Visual.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Yuki%27s_Casual_Clothing_Visual.png
+- yuki_casual2.webp: Puzzle Party! Yuki's Casual Clothing Visual 2.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Yuki%27s_Casual_Clothing_Visual_2.png
+- yuki_home.webp: Episode 5 Preview Crunchyroll.png · https://roshidere.fandom.com/wiki/File:Episode_5_Preview_Crunchyroll.png
+- yuki_home2.webp: Episode 5 Preview 3.png · https://roshidere.fandom.com/wiki/File:Episode_5_Preview_3.png
+- yuki_miko.webp: Yuki's Birthday Illustration 2026.png · https://roshidere.fandom.com/wiki/File:Yuki%27s_Birthday_Illustration_2026.png
+- yuki_coat.webp: ROSHIDERE illustration book 3 illustration 1 (draft).png · https://roshidere.fandom.com/wiki/File:ROSHIDERE_illustration_book_3_illustration_1_%28draft%29.png
+- yuki_evening.webp: Yuki Profile.png · https://roshidere.fandom.com/wiki/File:Yuki_Profile.png
+- yuki_fan.webp: nakahira guy · https://safebooru.org/index.php?page=post&s=view&id=5174955 · https://i.pximg.net/img-original/img/2024/08/31/12/57/12/121996013_p0.jpg
+- yuki_fan2.webp: migolu · https://safebooru.org/index.php?page=post&s=view&id=5131130 · https://twitter.com/mnbvcxz3349/status/1822467173375529116
+- ayano_uniform.webp: Ayano.png · https://roshidere.fandom.com/wiki/File:Ayano.png
+- ayano_v2.webp: Light Novel Volume 2 Chapter 4 Illustration 2.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_2_Chapter_4_Illustration_2.png
+- ayano_maid.webp: Episode 11 Preview 2.png · https://roshidere.fandom.com/wiki/File:Episode_11_Preview_2.png
+- ayano_v3.webp: Light Novel Volume 3 Color Illustration 3.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_3_Color_Illustration_3.png
+- ayano_v45.webp: Light Novel Volume 4.5 Color Illustration 1.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_4.5_Color_Illustration_1.png
+- ayano_summer.webp: Ayano Kimishima Character Visual 2.png · https://roshidere.fandom.com/wiki/File:Ayano_Kimishima_Character_Visual_2.png
+- ayano_v6.webp: Light Novel Volume 6 Chapter 4 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_6_Chapter_4_Illustration.png
+- ayano_v9.webp: Light Novel Volume 9 Color Illustration 1.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_9_Color_Illustration_1.png
+- ayano_v95.webp: Light Novel Volume 9.5 Vol7 SS1 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_9.5_Vol7_SS1_Illustration.png
+- ayano_v10.webp: Light Novel Volume 10 Chapter 2 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_10_Chapter_2_Illustration.png
+- ayano_v11.webp: Light Novel Volume 11 Chapter 4 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_11_Chapter_4_Illustration.png
+- ayano_casual.webp: Puzzle Party! Ayano's Casual Clothing Visual 2.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Ayano%27s_Casual_Clothing_Visual_2.png
+- ayano_casual2.webp: Puzzle Party! Ayano's Casual Clothing Visual.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Ayano%27s_Casual_Clothing_Visual.png
+- ayano_anime.webp: Episode 10 Preview 3.png · https://roshidere.fandom.com/wiki/File:Episode_10_Preview_3.png
+- nonoa_uniform.webp: Episode 8 Preview 2.png · https://roshidere.fandom.com/wiki/File:Episode_8_Preview_2.png
+- nonoa_v45.webp: Light Novel Volume 4.5 Chapter 2 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_4.5_Chapter_2_Illustration.png
+- nonoa_v4.webp: Light Novel Volume 4 Chapter 2 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_4_Chapter_2_Illustration.png
+- nonoa_summer.webp: Nonoa Design S2.png · https://roshidere.fandom.com/wiki/File:Nonoa_Design_S2.png
+- nonoa_v5.webp: Light Novel Volume 5 Chapter 6 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_5_Chapter_6_Illustration.png
+- nonoa_v6.webp: Light Novel Volume 6 Color Illustration 1.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_6_Color_Illustration_1.png
+- nonoa_v7.webp: Light Novel Volume 7 Chapter 7 Illustration 2.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_7_Chapter_7_Illustration_2.png
+- nonoa_v7b.webp: Light Novel Volume 7 Chapter 2 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_7_Chapter_2_Illustration.png
+- nonoa_v10.webp: Light Novel Volume 10 Cover (Clean).png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_10_Cover_%28Clean%29.png
+- nonoa_v11.webp: Light Novel Volume 11 Chapter 1 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_11_Chapter_1_Illustration.png
+- nonoa_casual.webp: Puzzle Party! Nonoa's Casual Clothing Visual 2.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Nonoa%27s_Casual_Clothing_Visual_2.png
+- nonoa_casual2.webp: Puzzle Party! Nonoa's Casual Clothing Visual.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Nonoa%27s_Casual_Clothing_Visual.png
+- nonoa_anime.webp: Episode 11 Preview 7.png · https://roshidere.fandom.com/wiki/File:Episode_11_Preview_7.png
+- sayaka_uniform.webp: Puzzle Party! Sayaka's Visual.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Sayaka%27s_Visual.png
+- sayaka_v2.webp: Light Novel Volume 2 Chapter 7 Illustration 1.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_2_Chapter_7_Illustration_1.png
+- sayaka_v45.webp: Light Novel Volume 4.5 Chapter 1 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_4.5_Chapter_1_Illustration.png
+- sayaka_summer.webp: Sayaka Taniyama Character Visual.png · https://roshidere.fandom.com/wiki/File:Sayaka_Taniyama_Character_Visual.png
+- sayaka_v5.webp: Light Novel Volume 5 Color Illustration 3.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_5_Color_Illustration_3.png
+- sayaka_v7.webp: Light Novel Volume 7 Chapter 2 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_7_Chapter_2_Illustration.png
+- sayaka_v10.webp: Light Novel Volume 10 Chapter 6 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_10_Chapter_6_Illustration.png
+- sayaka_v12.webp: Light Novel Volume 12 Chapter 1 Illustration 1.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_12_Chapter_1_Illustration_1.png
+- sayaka_casual.webp: Puzzle Party! Sayaka's Casual Clothing Visual 2.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Sayaka%27s_Casual_Clothing_Visual_2.png
+- sayaka_casual2.webp: Puzzle Party! Sayaka's Casual Clothing Visual.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Sayaka%27s_Casual_Clothing_Visual.png
+- sayaka_anime.webp: Episode 8 Preview 5.png · https://roshidere.fandom.com/wiki/File:Episode_8_Preview_5.png
+- chisaki_uniform.webp: Chisaki Design S1.png · https://roshidere.fandom.com/wiki/File:Chisaki_Design_S1.png
+- chisaki_v4.webp: Light Novel Volume 4 Chapter 4 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_4_Chapter_4_Illustration.png
+- chisaki_summer.webp: Chisaki Design S2.png · https://roshidere.fandom.com/wiki/File:Chisaki_Design_S2.png
+- chisaki_v9.webp: Light Novel Volume 9 Chapter 7 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_9_Chapter_7_Illustration.png
+- chisaki_v10.webp: Light Novel Volume 10 Color Illustration 2.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_10_Color_Illustration_2.png
+- chisaki_anime.webp: Episode 5 Preview 8.png · https://roshidere.fandom.com/wiki/File:Episode_5_Preview_8.png
+- chisaki_casual.webp: Puzzle Party! Chisaki's Casual Clothing Visual 2.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Chisaki%27s_Casual_Clothing_Visual_2.png
+- chisaki_casual2.webp: Puzzle Party! Chisaki's Casual Clothing Visual.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Chisaki%27s_Casual_Clothing_Visual.png
+- chisaki_art.webp: Chisaki.png · https://roshidere.fandom.com/wiki/File:Chisaki.png
+- elena_v7.webp: Light Novel Volume 7 Chapter 5 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_7_Chapter_5_Illustration.png
+- elena_wink.webp: Elena Narahashi Light Novel.png · https://roshidere.fandom.com/wiki/File:Elena_Narahashi_Light_Novel.png
+- elena_v8.webp: Light Novel Volume 8 Color Illustration 1.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_8_Color_Illustration_1.png
+- sumire_v6.webp: Light Novel Volume 6 Chapter 7 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_6_Chapter_7_Illustration.png
+- sumire_v7.webp: Light Novel Volume 7 Color Illustration 3.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_7_Color_Illustration_3.png
+- sumire_anime.webp: Sumire Kiryuuin Anime.png · https://roshidere.fandom.com/wiki/File:Sumire_Kiryuuin_Anime.png
+- miyabi_smile.webp: Miyabi Shikumagawa Light Novel.png · https://roshidere.fandom.com/wiki/File:Miyabi_Shikumagawa_Light_Novel.png
+- miyabi_manga.webp: Miyabi Shikumagawa Manga.png · https://roshidere.fandom.com/wiki/File:Miyabi_Shikumagawa_Manga.png
+- masachika_uniform.webp: Masachika Design S1.png · https://roshidere.fandom.com/wiki/File:Masachika_Design_S1.png
+- masachika_v1.webp: Light Novel Volume 1 Chapter 8 Illustration 2.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_1_Chapter_8_Illustration_2.png
+- masachika_anime.webp: Episode 11 Preview 5.png · https://roshidere.fandom.com/wiki/File:Episode_11_Preview_5.png
+- masachika_anime2.webp: Episode 12 Preview 7.png · https://roshidere.fandom.com/wiki/File:Episode_12_Preview_7.png
+- masachika_v2.webp: Light Novel Volume 2 Chapter 4 Illustration 1.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_2_Chapter_4_Illustration_1.png
+- masachika_home.webp: Episode 10 Preview Crunchyroll.png · https://roshidere.fandom.com/wiki/File:Episode_10_Preview_Crunchyroll.png
+- masachika_yukata.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=7025451 · https://x.com/roshidere/status/2084202612937630109
+- masachika_summer.webp: Masachika Kuze Character Visual 2.png · https://roshidere.fandom.com/wiki/File:Masachika_Kuze_Character_Visual_2.png
+- masachika_v5.webp: Light Novel Volume 5 Chapter 4 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_5_Chapter_4_Illustration.png
+- masachika_v6.webp: Light Novel Volume 6 Chapter 9 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_6_Chapter_9_Illustration.png
+- masachika_v7.webp: Light Novel Volume 7 Chapter 6 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_7_Chapter_6_Illustration.png
+- masachika_v11.webp: Light Novel Volume 11 Color Illustration 1.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_11_Color_Illustration_1.png
+- masachika_v11b.webp: Light Novel Volume 11 Chapter 7 Illustration.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_11_Chapter_7_Illustration.png
+- masachika_casual.webp: Puzzle Party! Masachika's Casual Clothing Visual.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Masachika%27s_Casual_Clothing_Visual.png
+- masachika_casual2.webp: Puzzle Party! Masachika's Casual Clothing Visual 2.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Masachika%27s_Casual_Clothing_Visual_2.png
+- masachika_art.webp: Masachika Kuze Light Novel.png · https://roshidere.fandom.com/wiki/File:Masachika_Kuze_Light_Novel.png
+- masachika_think.webp: Masachika Character Popularity Poll Illustration.png · https://roshidere.fandom.com/wiki/File:Masachika_Character_Popularity_Poll_Illustration.png
+- masachika_kimono.webp: Roshidere New Year Visual 2024.png · https://roshidere.fandom.com/wiki/File:Roshidere_New_Year_Visual_2024.png
+- takeshi_uniform.webp: Takeshi Maruyama Anime.png · https://roshidere.fandom.com/wiki/File:Takeshi_Maruyama_Anime.png
+- takeshi_v5.webp: Takeshi Maruyama Light Novel.png · https://roshidere.fandom.com/wiki/File:Takeshi_Maruyama_Light_Novel.png
+- takeshi_art.webp: Takeshi Maruyama.png · https://roshidere.fandom.com/wiki/File:Takeshi_Maruyama.png
+- takeshi_casual.webp: Puzzle Party! Takeshi's Casual Clothing Visual 2.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Takeshi%27s_Casual_Clothing_Visual_2.png
+- takeshi_casual2.webp: Puzzle Party! Takeshi's Casual Clothing Visual.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Takeshi%27s_Casual_Clothing_Visual.png
+- hikaru_uniform.webp: Hikaru Kiyomiya Anime.png · https://roshidere.fandom.com/wiki/File:Hikaru_Kiyomiya_Anime.png
+- hikaru_v5.webp: Hikaru Kiyomiya Light Novel.png · https://roshidere.fandom.com/wiki/File:Hikaru_Kiyomiya_Light_Novel.png
+- hikaru_art.webp: Hikaru Kiyomiya.png · https://roshidere.fandom.com/wiki/File:Hikaru_Kiyomiya.png
+- hikaru_casual.webp: Puzzle Party! Hikaru's Casual Clothing Visual 2.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Hikaru%27s_Casual_Clothing_Visual_2.png
+- hikaru_casual2.webp: Puzzle Party! Hikaru's Casual Clothing Visual.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Hikaru%27s_Casual_Clothing_Visual.png
+- touya_uniform.webp: Touya Design S1.png · https://roshidere.fandom.com/wiki/File:Touya_Design_S1.png
+- touya_summer.webp: Touya Design S2.png · https://roshidere.fandom.com/wiki/File:Touya_Design_S2.png
+- touya_anime.webp: Episode 2 Preview 2.png · https://roshidere.fandom.com/wiki/File:Episode_2_Preview_2.png
+- touya_v7.webp: Light Novel Volume 7 Chapter 7 Illustration 1.png · https://roshidere.fandom.com/wiki/File:Light_Novel_Volume_7_Chapter_7_Illustration_1.png
+- touya_art.webp: Touya Kenzaki.png · https://roshidere.fandom.com/wiki/File:Touya_Kenzaki.png
+- touya_casual.webp: Puzzle Party! Touya's Casual Clothing Visual 2.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Touya%27s_Casual_Clothing_Visual_2.png
+- touya_casual2.webp: Puzzle Party! Touya's Casual Clothing Visual.png · https://roshidere.fandom.com/wiki/File:Puzzle_Party%21_Touya%27s_Casual_Clothing_Visual.png
+- yuushou_art.webp: Yuushou Kiryuuin.png · https://roshidere.fandom.com/wiki/File:Yuushou_Kiryuuin.png
+- andou_art.webp: Andou Anime.png · https://roshidere.fandom.com/wiki/File:Andou_Anime.png
+- yumi_anime.webp: Yumi Suou Anime.png · https://roshidere.fandom.com/wiki/File:Yumi_Suou_Anime.png
+- yumi_kimono.webp: Yumi Suou Light Novel.png · https://roshidere.fandom.com/wiki/File:Yumi_Suou_Light_Novel.png
+- gensei_anime.webp: Gensei Suou Anime.png · https://roshidere.fandom.com/wiki/File:Gensei_Suou_Anime.png
+- gensei_ln.webp: Gensei Suou Light Novel.png · https://roshidere.fandom.com/wiki/File:Gensei_Suou_Light_Novel.png
+- kyoutarou_ln.webp: Kyoutarou Kuze Light Novel.png · https://roshidere.fandom.com/wiki/File:Kyoutarou_Kuze_Light_Novel.png
+- tomohisa_anime.webp: Tomohisa Kuze Anime.png · https://roshidere.fandom.com/wiki/File:Tomohisa_Kuze_Anime.png
+- akemi_anime.webp: Akemi Kujou Anime.png · https://roshidere.fandom.com/wiki/File:Akemi_Kujou_Anime.png
+
+## Places
+
+- s4029663.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4029663 · https://i.pximg.net/img-original/img/2019/03/16/13/14/22/73707566_p0.jpg
+- s4079957.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4079957 · https://i.pximg.net/img-original/img/2022/07/07/22/26/36/99568951_p0.jpg
+- s4085171.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4085171 · https://i.pximg.net/img-original/img/2022/04/26/18/16/44/97895650_p0.jpg
+- s4090705.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4090705 · https://i.pximg.net/img-original/img/2021/04/06/22/41/30/88981789_p1.jpg
+- s4090706.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4090706 · https://i.pximg.net/img-original/img/2021/04/06/22/41/30/88981789_p0.jpg
+- s4090707.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4090707 · https://i.pximg.net/img-original/img/2021/04/06/22/41/30/88981789_p2.jpg
+- s4092317.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4092317 · https://i.pximg.net/img-original/img/2017/09/15/12/03/12/64965009_p0.jpg
+- s4094205.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4094205 · https://i.pximg.net/img-original/img/2022/07/30/13/12/34/100097929_p0.jpg
+- s4095897.webp: xi chen chen · https://safebooru.org/index.php?page=post&s=view&id=4095897 · https://i.pximg.net/img-original/img/2021/10/14/01/42/37/93429644_p0.jpg
+- s4109982.webp: xingzhi lv · https://safebooru.org/index.php?page=post&s=view&id=4109982 · https://i.pximg.net/img-original/img/2022/08/08/15/03/33/100326575_p0.jpg
+- s4110015.webp: xingzhi lv · https://safebooru.org/index.php?page=post&s=view&id=4110015 · https://i.pximg.net/img-original/img/2022/08/08/14/58/58/100326499_p0.jpg
+- s4111401.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4111401 · https://i.pximg.net/img-original/img/2022/08/16/04/06/03/100520765_p0.png
+- s4111403.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4111403 · https://i.pximg.net/img-original/img/2022/08/16/04/07/32/100520780_p0.png
+- s4147364.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4147364 · https://i.pximg.net/img-original/img/2021/09/12/03/07/22/92681803_p0.png
+- s4157413.webp: xingzhi lv · https://safebooru.org/index.php?page=post&s=view&id=4157413 · https://i.pximg.net/img-original/img/2022/09/30/09/21/51/101579961_p0.jpg
+- s4203276.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4203276 · https://i.pximg.net/img-original/img/2022/11/12/23/31/37/102738229_p0.jpg
+- s4244880.webp: artist not named on the source page (from bocchi the rock!) · https://safebooru.org/index.php?page=post&s=view&id=4244880 · https://i.pximg.net/img-original/img/2022/12/24/13/17/24/103857164_p0.jpg
+- s4290010.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4290010 · https://i.pximg.net/img-original/img/2023/03/10/21/43/06/106091031_p0.png
+- s4290016.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4290016 · https://i.pximg.net/img-original/img/2023/03/10/21/44/10/106091072_p1.png
+- s4317102.webp: arsenixc · https://safebooru.org/index.php?page=post&s=view&id=4317102 · https://i.pximg.net/img-original/img/2023/04/04/00/00/24/106841950_p3.jpg
+- s4333581.webp: arsenixc · https://safebooru.org/index.php?page=post&s=view&id=4333581 · https://i.pximg.net/img-original/img/2023/04/19/00/00/30/107306280_p2.jpg
+- s4347599.webp: rune xiao · https://safebooru.org/index.php?page=post&s=view&id=4347599 · https://i.pximg.net/img-original/img/2022/12/31/18/42/32/104083335_p0.png
+- s4358950.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4358950 · https://i.pximg.net/img-original/img/2023/03/14/21/27/22/106215970_p0.jpg
+- s4364904.webp: pigsomedom · https://safebooru.org/index.php?page=post&s=view&id=4364904 · https://twitter.com/Pigsomedom/status/1652588843831541760
+- s4371872.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4371872 · https://i.pximg.net/img-original/img/2018/09/18/22/28/59/70762089_p0.jpg
+- s4371876.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4371876 · https://i.pximg.net/img-original/img/2018/09/18/22/38/27/70762298_p0.jpg
+- s4371881.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4371881 · https://i.pximg.net/img-original/img/2018/09/18/22/17/45/70761862_p0.jpg
+- s4386496.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4386496 · https://surafin.artstation.com/projects/nQrwn4
+- s4386513.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4386513 · https://twitter.com/QS2435/status/1231904273493045249
+- s4391860.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4391860 · https://i.pximg.net/img-original/img/2023/04/14/00/01/17/107149151_p1.jpg
+- s4427435.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4427435 · https://i.pximg.net/img-original/img/2023/07/03/17/27/42/109582705_p0.png
+- s4484648.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4484648 · https://twitter.com/bgstudioceleste/status/1648257225591508993
+- s4492922.webp: justinas vitkus (from touhou, touhou cannonball) · https://safebooru.org/index.php?page=post&s=view&id=4492922 · https://e-hentai.org/s/5fac180f9a/1504816-158
+- s4493360.webp: justinas vitkus (from touhou, touhou cannonball) · https://safebooru.org/index.php?page=post&s=view&id=4493360 · https://e-hentai.org/s/a196a29ef8/1504816-161
+- s4516298.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4516298 · https://twitter.com/meron_2770/status/1671083698891153410
+- s4516299.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4516299 · https://twitter.com/meron_2770/status/1671083698891153410
+- s4517581.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4517581 · https://i.pximg.net/img-original/img/2023/09/12/22/29/35/111670408_p0.png
+- s4537051.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4537051 · https://twitter.com/hkwryyy_pepe/status/1693528474701697105
+- s4551857.webp: artist not named on the source page (from uta no prince-sama) · https://safebooru.org/index.php?page=post&s=view&id=4551857 · https://static.wikia.nocookie.net/shining-live/images/4/4a/Bg_Journalists_Room.png/revision/latest?cb=20221025200140
+- s4611310.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4611310 · https://i.pximg.net/img-original/img/2016/08/26/15/45/42/58654356_p4.png
+- s4649637.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4649637 · https://i.pximg.net/img-original/img/2023/12/13/23/50/45/112347971_p0.jpg
+- s4661115.webp: izumi tsubasu (from re:stage!) · https://safebooru.org/index.php?page=post&s=view&id=4661115
+- s4661190.webp: izumi tsubasu (from re:stage!) · https://safebooru.org/index.php?page=post&s=view&id=4661190
+- s4661207.webp: izumi tsubasu (from re:stage!) · https://safebooru.org/index.php?page=post&s=view&id=4661207
+- s4661244.webp: izumi tsubasu (from re:stage!) · https://safebooru.org/index.php?page=post&s=view&id=4661244
+- s4661246.webp: izumi tsubasu (from re:stage!) · https://safebooru.org/index.php?page=post&s=view&id=4661246
+- s4661250.webp: izumi tsubasu (from re:stage!) · https://safebooru.org/index.php?page=post&s=view&id=4661250
+- s4661295.webp: izumi tsubasu (from re:stage!) · https://safebooru.org/index.php?page=post&s=view&id=4661295
+- s4661297.webp: izumi tsubasu (from re:stage!) · https://safebooru.org/index.php?page=post&s=view&id=4661297
+- s4661382.webp: izumi tsubasu (from re:stage!) · https://safebooru.org/index.php?page=post&s=view&id=4661382
+- s4661408.webp: izumi tsubasu (from re:stage!) · https://safebooru.org/index.php?page=post&s=view&id=4661408
+- s4661459.webp: izumi tsubasu (from re:stage!) · https://safebooru.org/index.php?page=post&s=view&id=4661459
+- s4695383.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4695383 · https://i.pximg.net/img-original/img/2019/06/30/21/51/45/75488258_p0.jpg
+- s4695441.webp: artist not named on the source page (from mcdonald's) · https://safebooru.org/index.php?page=post&s=view&id=4695441 · https://i.pximg.net/img-original/img/2019/07/24/15/33/25/75886228_p0.jpg
+- s4784747.webp: artist not named on the source page (from lovebrush chronicles) · https://safebooru.org/index.php?page=post&s=view&id=4784747 · https://www.weibo.com/1553054401/JqHm69FV7
+- s4835264.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4835264 · https://twitter.com/Azuma_Hatori/status/1474371050180067331
+- s4835272.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4835272 · https://twitter.com/Azuma_Hatori/status/1426558412511272961
+- s4835278.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4835278 · https://i.pximg.net/img-original/img/2021/03/29/20/39/54/88792095_p2.png
+- s4835281.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4835281 · https://i.pximg.net/img-original/img/2021/03/29/20/39/54/88792095_p1.png
+- s4950984.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=4950984 · https://i.pximg.net/img-original/img/2024/05/03/11/25/37/118381832_p0.jpg
+- s5055788.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=5055788 · https://twitter.com/sanegesan/status/1520392000591187973
+- s5071580.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=5071580 · https://twitter.com/homenobi_bg/status/1739616842447290644
+- s5084598.webp: artist not named on the source page (from lovebrush chronicles) · https://safebooru.org/index.php?page=post&s=view&id=5084598 · https://www.weibo.com/1553054401/Jr0mY2LPd
+- s5084599.webp: artist not named on the source page (from lovebrush chronicles) · https://safebooru.org/index.php?page=post&s=view&id=5084599 · https://www.weibo.com/1553054401/Jr0mY2LPd
+- s5135298.webp: hariken · https://safebooru.org/index.php?page=post&s=view&id=5135298 · https://i.pximg.net/img-original/img/2019/11/19/08/58/16/77888342_p0.png
+- s5167906.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=5167906 · https://i.pximg.net/img-original/img/2020/01/16/23/27/03/76611499_p0.png
+- s5172627.webp: artist not named on the source page (from given) · https://safebooru.org/index.php?page=post&s=view&id=5172627 · https://given-anime.com/assets_umi/img/story_img01.jpg
+- s5271549.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=5271549 · https://twitter.com/hkwryyy_pepe/status/1804853305216213079
+- s5346454.webp: artist not named on the source page (from netflix) · https://safebooru.org/index.php?page=post&s=view&id=5346454 · https://twitter.com/lingy000/status/1729951781193404891
+- s5605430.webp: artist not named on the source page (from link! like! love live!, love live!) · https://safebooru.org/index.php?page=post&s=view&id=5605430 · https://twitter.com/hasunosora_SIC/status/1612011353891299328
+- s5716477.webp: coffee maker, koyama satsuki · https://safebooru.org/index.php?page=post&s=view&id=5716477 · https://twitter.com/KoyamaSatsuki/status/1839992931849224395
+- s5725829.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5725829 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_11141.jpg
+- s5728246.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5728246 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_11142.jpg
+- s5729577.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5729577 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_11143.jpg
+- s5752269.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5752269 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_12065.jpg
+- s5754698.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5754698 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_12072.jpg
+- s5754702.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5754702 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_12071.jpg
+- s5754993.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5754993 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_12073.jpg
+- s5769888.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5769888 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_12101.jpg
+- s5770051.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5770051 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_12102.jpg
+- s5770477.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5770477 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_12103.jpg
+- s5781295.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5781295 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_13011.jpg
+- s5783979.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5783979 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_13014.jpg
+- s5787986.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5787986 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_13017.jpg
+- s5813000.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5813000 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_13061.jpg
+- s5813168.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5813168 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_13062.jpg
+- s5813262.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5813262 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_13063.jpg
+- s5820179.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5820179 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_13152.jpg
+- s5820254.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5820254 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_13153.jpg
+- s5820476.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5820476 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_13154.jpg
+- s5828866.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5828866 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_14051.jpg
+- s5828905.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5828905 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_14052.jpg
+- s5830967.webp: artist not named on the source page (from magia record: mahou shoujo madoka magica gaiden, mahou shoujo madoka magica) · https://safebooru.org/index.php?page=post&s=view&id=5830967 · https://pi.rika.ren/magica/resource/image_native/bg/story/bg_adv_14053.jpg
+- s5852895.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=5852895
+- s5854971.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=5854971
+- s5858306.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=5858306
+- s5864122.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=5864122
+- s5864645.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=5864645
+- s5864647.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=5864647
+- s5864650.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=5864650
+- s5865686.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=5865686
+- s5865693.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=5865693
+- s5865694.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=5865694
+- s5954737.webp: arsenixc · https://safebooru.org/index.php?page=post&s=view&id=5954737 · https://i.pximg.net/img-original/img/2025/07/25/23/59/49/133110699_p0.jpg
+- s5983967.webp: artist not named on the source page (from hikaru ga shinda natsu) · https://safebooru.org/index.php?page=post&s=view&id=5983967 · https://twitter.com/kouhei_honda_/status/1943223222931010042
+- s5998193.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=5998193 · https://twitter.com/sanegesan/status/1942008185134682453
+- s6027228.webp: artist not named on the source page (from touhou, touhou lostword) · https://safebooru.org/index.php?page=post&s=view&id=6027228 · https://lostword.sukusuku.top/post/1622
+- s6035034.webp: artist not named on the source page (from touhou, touhou lostword) · https://safebooru.org/index.php?page=post&s=view&id=6035034 · https://lostword.sukusuku.top/post/1476
+- s6065736.webp: ben lo · https://safebooru.org/index.php?page=post&s=view&id=6065736 · https://benlo.artstation.com/projects/lRK8We
+- s6254360.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=6254360 · https://i.pximg.net/img-original/img/2025/11/26/07/31/38/137903812_p0.jpg
+- s6547160.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=6547160 · https://i.pximg.net/img-original/img/2020/11/13/21/37/28/85647064_p11.jpg
+- s6547161.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=6547161 · https://i.pximg.net/img-original/img/2020/11/13/21/37/28/85647064_p10.jpg
+- s6547165.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=6547165 · https://i.pximg.net/img-original/img/2020/11/13/21/37/28/85647064_p9.jpg
+- s6665255.webp: artist not named on the source page (from blue archive) · https://safebooru.org/index.php?page=post&s=view&id=6665255
+- s6672671.webp: artist not named on the source page (from blue archive) · https://safebooru.org/index.php?page=post&s=view&id=6672671
+- s6745762.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=6745762 · https://x.com/chisagogo2/status/1847036364954738969
+- s6803543.webp: artist not named on the source page (from kouyoku senki exs-tia) · https://safebooru.org/index.php?page=post&s=view&id=6803543
+- s6803622.webp: artist not named on the source page (from kouyoku senki exs-tia) · https://safebooru.org/index.php?page=post&s=view&id=6803622
+- s6859715.webp: artist not named on the source page (from kouyoku senki exs-tia) · https://safebooru.org/index.php?page=post&s=view&id=6859715
+- s6882434.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=6882434
+- s6901906.webp: artist not named on the source page (from kouyoku senki exs-tia) · https://safebooru.org/index.php?page=post&s=view&id=6901906
+- s6909045.webp: artist not named on the source page (from love live!, love live! nijigasaki high school idol club, love live! school idol festival all stars) · https://safebooru.org/index.php?page=post&s=view&id=6909045 · https://x.com/LLAS_STAFF/status/1253941813880090624
+- s6909061.webp: artist not named on the source page (from love live!, love live! school idol festival, love live! sunshine!!) · https://safebooru.org/index.php?page=post&s=view&id=6909061 · https://x.com/LLAS_STAFF/status/1253941813880090624
+- s6993776.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=6993776 · https://sukebei.nyaa.si/view/2570815
+- s7010020.webp: artist not named on the source page (from subarashiki hibi) · https://safebooru.org/index.php?page=post&s=view&id=7010020
+- s7010025.webp: artist not named on the source page (from subarashiki hibi) · https://safebooru.org/index.php?page=post&s=view&id=7010025
+- s7010026.webp: artist not named on the source page (from subarashiki hibi) · https://safebooru.org/index.php?page=post&s=view&id=7010026
+- s7010034.webp: artist not named on the source page (from subarashiki hibi) · https://safebooru.org/index.php?page=post&s=view&id=7010034
+- s7010036.webp: artist not named on the source page (from subarashiki hibi) · https://safebooru.org/index.php?page=post&s=view&id=7010036
+- s7010037.webp: artist not named on the source page (from subarashiki hibi) · https://safebooru.org/index.php?page=post&s=view&id=7010037
+- s7011212.webp: artist not named on the source page (from subarashiki hibi) · https://safebooru.org/index.php?page=post&s=view&id=7011212
+- s7011319.webp: artist not named on the source page (from subarashiki hibi) · https://safebooru.org/index.php?page=post&s=view&id=7011319
+- s7011320.webp: artist not named on the source page (from subarashiki hibi) · https://safebooru.org/index.php?page=post&s=view&id=7011320
+- s7011342.webp: artist not named on the source page (from subarashiki hibi) · https://safebooru.org/index.php?page=post&s=view&id=7011342
+- s7011343.webp: artist not named on the source page (from subarashiki hibi) · https://safebooru.org/index.php?page=post&s=view&id=7011343
+- s7011351.webp: artist not named on the source page (from subarashiki hibi) · https://safebooru.org/index.php?page=post&s=view&id=7011351
+- s7067853.webp: artist not named on the source page · https://safebooru.org/index.php?page=post&s=view&id=7067853 · https://x.com/DanielJFreeze/status/2047813021045494216
+- s7110988.webp: mikago kotaro (from hentai prison) · https://safebooru.org/index.php?page=post&s=view&id=7110988
+- s7111273.webp: mikago kotaro (from hentai prison) · https://safebooru.org/index.php?page=post&s=view&id=7111273
+- s7111274.webp: mikago kotaro (from hentai prison) · https://safebooru.org/index.php?page=post&s=view&id=7111274
+- s7111277.webp: mikago kotaro (from hentai prison) · https://safebooru.org/index.php?page=post&s=view&id=7111277
+- s7170664.webp: maine · https://safebooru.org/index.php?page=post&s=view&id=7170664 · https://x.com/tagsalegirl/status/1692912625506517186
+- w106.webp: Episode 2 Preview 3.png · https://roshidere.fandom.com/wiki/File:Episode_2_Preview_3.png
+- w127.webp: Episode 4 Preview 6.png · https://roshidere.fandom.com/wiki/File:Episode_4_Preview_6.png
+- w137.webp: Episode 5 Preview 7.png · https://roshidere.fandom.com/wiki/File:Episode_5_Preview_7.png
+- w143.webp: Episode 6 Preview 4.png · https://roshidere.fandom.com/wiki/File:Episode_6_Preview_4.png
+- w148.webp: Episode 6 Preview Crunchyroll.png · https://roshidere.fandom.com/wiki/File:Episode_6_Preview_Crunchyroll.png
+- w160.webp: Episode 8 Preview 3.png · https://roshidere.fandom.com/wiki/File:Episode_8_Preview_3.png
+- w68.webp: Episode 1 Preview 1.png · https://roshidere.fandom.com/wiki/File:Episode_1_Preview_1.png
+- w72.webp: Episode 1 Preview 5.png · https://roshidere.fandom.com/wiki/File:Episode_1_Preview_5.png
+- w732.webp: Seiren Private Academy Anime.png · https://roshidere.fandom.com/wiki/File:Seiren_Private_Academy_Anime.png
+- w733.webp: Seiren Private Academy Manga.png · https://roshidere.fandom.com/wiki/File:Seiren_Private_Academy_Manga.png
+- w753.webp: The Cauldron of Hell Anime.png · https://roshidere.fandom.com/wiki/File:The_Cauldron_of_Hell_Anime.png
+- w754.webp: The Cauldron of Hell Blood Pond Hell.png · https://roshidere.fandom.com/wiki/File:The_Cauldron_of_Hell_Blood_Pond_Hell.png
+- w757.webp: The Cauldron of Hell Interior.png · https://roshidere.fandom.com/wiki/File:The_Cauldron_of_Hell_Interior.png
+- w76.webp: Episode 1 Preview Crunchyroll.png · https://roshidere.fandom.com/wiki/File:Episode_1_Preview_Crunchyroll.png
+- w90.webp: Episode 11 Preview 5.png · https://roshidere.fandom.com/wiki/File:Episode_11_Preview_5.png
