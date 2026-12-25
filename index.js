@@ -4,6 +4,8 @@
 import { CAST, LOOKS, OUTFITS, PLACES, MAPS } from './data.js';
 import { byId, placeById, stage, readChat, readMessage, readPlace, lightOf, picturesFor, chooseLook, heartsLine } from './core.js';
 
+import { makeWindow } from './win.js';
+
 const HERE = new URL('.', import.meta.url).href;
 const PLACE_PIC = (f) => `${HERE}images/places/${f}.webp`;
 const FACE_PIC = (id, look) => `${HERE}images/portraits/${id}_${look}.webp`;
@@ -12,7 +14,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 
 // ------------------------------------------------------------------ settings
 const KEY = 'roshidere_companion';
-const DEFAULTS = { open: true, fold: false, hideRoster: true, strip: true, unmet: true, pages: true, sort: 'card', pos: null, pins: {}, places: {}, others: false, wear: false };
+const DEFAULTS = { open: true, fold: false, hideRoster: true, strip: true, unmet: true, pages: true, sort: 'card', pos: null, map: null, pins: {}, places: {}, others: false, wear: false };
 let S = { ...DEFAULTS };
 try { S = { ...DEFAULTS, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { /* first run */ }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* storage full or blocked */ } };
@@ -27,6 +29,8 @@ let person = null;        // open character sheet
 let panel = 'scene';      // scene | settings
 let card, mapBox;
 
+/** Only speak up in chats of this world; other cards stay untouched. */
+const ours = () => { const c = ctx(); return /roshidere|roshi-?dere|alya sometimes|hides her feelings/i.test(`${c?.name2 || ''} ${c?.characters?.[c?.characterId]?.name || ''}`) || (view?.headAt >= 0 && /seirei|ROSHI-ARC/i.test(String(c?.chat?.[view.headAt]?.mes || '').slice(0, 3000))); };
 const chatId = () => { const c = ctx(); return String(c?.getCurrentChatId?.() ?? c?.chatId ?? ''); };
 
 function compute(upto) {
@@ -211,22 +215,19 @@ function settings() {
 }
 
 // ------------------------------------------------------------------ drawing
-function place(el) {
-  if (S.pos) {
-    const w = el.offsetWidth || 340;
-    el.style.left = `${Math.max(4, Math.min(innerWidth - Math.min(w, innerWidth) - 4, S.pos.x))}px`;
-    el.style.top = `${Math.max(4, Math.min(innerHeight - 60, S.pos.y))}px`;
-    el.style.right = 'auto';
-  } else { el.style.left = el.style.top = el.style.right = ''; }
-}
+let cardWin, mapWin;
+/** The picture grows with the panel. */
+const grow = (el, size) => { if (size?.w) el.style.setProperty('--hero', `${Math.round(Math.max(120, Math.min(Math.max(198, size.w * 0.52), (size.h || innerHeight) * 0.5)))}px`); else el.style.removeProperty('--hero'); };
+const place = () => cardWin?.place();
 
 function draw() {
   if (!card) return;
   document.body.classList.toggle('rc-hide-roster', !!S.hideRoster);
-  card.hidden = !S.open;
-  if (!S.open) return;
+  if (!S.open) { card.hidden = true; return; }
   if (viewAt != null && viewAt >= (ctx()?.chat?.length || 0)) viewAt = null;      // that message was deleted
   view = compute(viewAt ?? undefined);
+  card.hidden = !ours();
+  if (card.hidden) return;
   const scroll = card.querySelector('.rc-body')?.scrollTop || 0;
   const mode = person || panel;
   card.className = `rc-card ${S.fold ? 'folded' : ''}`;
@@ -240,7 +241,7 @@ function draw() {
     if (mode === draw.mode) body.scrollTop = scroll;
   }
   draw.mode = mode;
-  place(card);
+  place();
 }
 
 let queued = false;
@@ -251,22 +252,26 @@ function refresh() {           // many chat events arrive together: one redraw i
 }
 
 // ------------------------------------------------------------------ chat messages
+/** The messages on the page, each with the spot for its strip: in SillyTavern, and in Lumiverse. */
+const messagesShown = () => ctx()?.lumi?.slots() || [...document.querySelectorAll('#chat .mes')].map((el) => {
+  const box = el.querySelector('.mes_text');
+  return { i: Number(el.getAttribute('mesid')), box, get node() { return el.querySelector('.rc-strip'); }, put(n) { el.querySelector('.rc-strip')?.remove(); if (n) box.before(n); } };
+});
 function decorate() {
   const chat = ctx()?.chat || [];
-  for (const el of document.querySelectorAll('#chat .mes')) {
-    const i = Number(el.getAttribute('mesid'));
-    const m = chat[i], box = el.querySelector('.mes_text');
-    if (!m || !box) continue;
+  for (const at of messagesShown()) {
+    const { i, box } = at, m = chat[i];
+    if (!m || box === null) continue;
     // A roster line the card's display scripts did not turn into a box
-    if (/\[HEARTS\]/.test(box.textContent) && !box.querySelector('.rc-raw')) {
+    if (box && /\[HEARTS\]/.test(box.textContent) && !box.querySelector('.rc-raw')) {
       const walk = document.createTreeWalker(box, NodeFilter.SHOW_TEXT);
       const hits = [];
       while (walk.nextNode()) if (/^\s*\[HEARTS\]\s*♥/.test(walk.currentNode.data) && !walk.currentNode.parentElement.closest('[data-rosh-hud],pre,details,textarea')) hits.push(walk.currentNode);
       for (const n of hits) { const s = document.createElement('span'); s.className = 'rc-raw'; n.replaceWith(s); s.append(n); }
     }
-    const old = el.querySelector('.rc-strip');
-    const info = S.strip && !m.is_user ? readMessage(m.mes) : null;
-    if (!info?.hasHeader || !info.place) { old?.remove(); continue; }
+    const old = at.node;
+    const info = S.strip && !m.is_user && ours() ? readMessage(m.mes) : null;
+    if (!info?.hasHeader || !info.place) { if (old) at.put(null); continue; }
     const key = JSON.stringify([info.place, info.period, info.arc, info.cast.map((c) => c.id), S.pins[chatId()], S.places[info.place], S.pages]);
     if (old?.dataset.key === key) continue;
     const spot = S.places[info.place] ? { place: placeById.get(S.places[info.place]) } : readPlace(info.place);
@@ -276,8 +281,7 @@ function decorate() {
     const v = { head: info, place: spot.place };
     const faces = [...new Set([...info.scene, ...info.cast.map((c) => c.id)])].filter((id) => id && id !== info.player).slice(0, 6);
     strip.innerHTML = `${pic ? `<img src="${PLACE_PIC(pic.f)}" alt="" loading="lazy">` : ''}<span>${esc(spot.place?.n || info.place)}</span><span class="rc-faces">${faces.map((id) => face(id, '', '', lookOf(id, v))).join('')}</span>`;
-    old?.remove();
-    box.before(strip);
+    at.put(strip);
   }
 }
 
@@ -293,10 +297,11 @@ function openMap() {
   mapBox.addEventListener('click', onMapClick);
   mapBox.addEventListener('wheel', onWheel, { passive: false });
   mapBox.addEventListener('pointerdown', onPan);
+  mapWin = makeWindow({ host: mapBox, el: () => mapBox?.querySelector('.rc-mapcard'), drag: '.rc-maphead', min: [320, 300], get: () => S.map, set: (g, done) => { S.map = g; if (done) save(); }, off: () => innerWidth <= 700, changed: () => applyZoom() });
   document.addEventListener('keydown', onKey, true);
   drawMap();
 }
-function closeMap() { mapBox?.remove(); mapBox = null; document.removeEventListener('keydown', onKey, true); }
+function closeMap() { mapBox?.remove(); mapBox = mapWin = null; document.removeEventListener('keydown', onKey, true); }
 const onKey = (e) => { if (e.key === 'Escape') { e.stopPropagation(); closeMap(); } };
 
 function drawMap() {
@@ -316,6 +321,7 @@ function drawMap() {
     <div class="rc-stagebox"><div class="rc-stagein" style="aspect-ratio:${M.w}/${M.h}"><img class="${view.light}" src="${MAP_PIC(mapAt)}" alt="${esc(M.n)} map" draggable="false">${r ? routeSvg(r, mapAt) : ''}${[...spots].map(pin).join('')}${mapAt === 'city' ? `<button class="rc-pin key" data-map="campus" style="${pinCss(CAMPUS_IN_CITY, 'city')}"><i></i><span>Seirei Academy</span></button>` : ''}${here ? `<i class="rc-dot big" style="${pinCss(here, mapAt)}"></i>` : ''}</div>
       <div class="rc-zoom"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">−</button><button data-z="me" aria-label="Zoom to me" title="Zoom to me">◎</button></div></div>
     <div class="rc-mapfoot">${sel ? `<div class="rc-gal">${pics.map((p) => `<img src="${PLACE_PIC(p.f)}" alt="${esc(sel.n)}" loading="lazy">`).join('')}</div><div><b>${esc(sel.n)}</b>${same.length > 1 ? `<div class="rc-same">${same.map((p) => `<button data-pin="${p.id}" class="${p === sel ? 'on' : ''}">${esc(p.n)}</button>`).join('')}</div>` : ''}</div>` : ''}<p>${esc(where)}</p></div></div>`;
+  mapWin?.place();
   applyZoom();
 }
 function applyZoom() {
@@ -323,7 +329,8 @@ function applyZoom() {
   if (!el) return;
   const W = el.offsetWidth, H = el.offsetHeight;
   zoom.k = Math.min(6, Math.max(1, zoom.k));
-  zoom.x = Math.min(0, Math.max(W - W * zoom.k, zoom.x)); zoom.y = Math.min(0, Math.max(H - H * zoom.k, zoom.y));
+  const box = el.parentElement;
+  zoom.x = Math.min(0, Math.max(Math.min(W, box.clientWidth) - W * zoom.k, zoom.x)); zoom.y = Math.min(0, Math.max(Math.min(H, box.clientHeight) - H * zoom.k, zoom.y));
   el.style.transform = `translate(${zoom.x}px,${zoom.y}px) scale(${zoom.k})`;
   el.style.setProperty('--k', zoom.k);
   el.classList.toggle('near', zoom.k > 1.7);
@@ -395,7 +402,7 @@ const actions = {
   map() { openMap(); },
   'look-prev'() { stepLook(-1); }, 'look-next'() { stepLook(1); },
   unpin() { const p = S.pins[chatId()]; delete p[person]; if (!Object.keys(p).length) delete S.pins[chatId()]; save(); refresh(); },
-  resetpos() { S.pos = null; save(); },
+  resetpos() { S.pos = S.map = null; save(); },
 };
 async function copyHearts(btn) {
   const text = heartsLine(view);
@@ -404,15 +411,14 @@ async function copyHearts(btn) {
   catch { const t = document.createElement('textarea'); t.value = text; document.body.append(t); t.select(); ok = document.execCommand('copy'); t.remove(); }
   btn.textContent = ok ? 'Copied' : 'Could not copy';
 }
-let dragged = false;
 function onCardClick(e) {
-  if (dragged) { dragged = false; return; }
   const act = e.target.closest('[data-act]'), who = e.target.closest('[data-person]'), go = e.target.closest('[data-goto]');
   if (act?.dataset.act === 'copy') return void copyHearts(act);
   if (act) actions[act.dataset.act]?.();
   else if (go) {
     const mes = document.querySelector(`#chat .mes[mesid="${go.dataset.goto}"]`);
-    if (mes) mes.scrollIntoView({ block: 'center' });
+    if (ctx()?.lumi?.scrollTo(Number(go.dataset.goto))) { /* Lumiverse went there */ }
+    else if (mes) mes.scrollIntoView({ block: 'center' });
     else { viewAt = Number(go.dataset.goto); person = null; }                       // SillyTavern has not loaded that far back
   }
   else if (who) { person = who.dataset.person; panel = 'scene'; }
@@ -425,20 +431,10 @@ function onCardChange(e) {
   else if (e.target.matches('[data-act-place]')) { const line = view.head.place; if (e.target.value) S.places[line] = e.target.value; else delete S.places[line]; save(); }
   refresh();
 }
-function onDrag(e) {
-  if (!e.target.closest('[data-drag]') || e.target.closest('button')) return;
-  const b = card.getBoundingClientRect(), sx = e.clientX, sy = e.clientY;
-  dragged = false;
-  const move = (ev) => {
-    if (!dragged && Math.hypot(ev.clientX - sx, ev.clientY - sy) < 5) return;
-    dragged = true; S.pos = { x: b.left + ev.clientX - sx, y: b.top + ev.clientY - sy }; place(card);
-  };
-  const up = () => { removeEventListener('pointermove', move); removeEventListener('pointerup', up); removeEventListener('pointercancel', up); if (dragged) { save(); setTimeout(() => { dragged = false; }, 0); } };
-  addEventListener('pointermove', move); addEventListener('pointerup', up); addEventListener('pointercancel', up);
-}
 
 function toggle() { S.open = !S.open; if (S.open) S.fold = false; save(); draw(); }
 function menuItem(icon, label, fn) {
+  if (ctx()?.lumi) { ctx().lumi.menu(label, fn); return; }
   const menu = document.getElementById('extensionsMenu');
   if (!menu) return;
   const el = document.createElement('div');
@@ -455,7 +451,7 @@ function start(c) {
   document.body.append(card);
   card.addEventListener('click', onCardClick);
   card.addEventListener('change', onCardChange);
-  card.addEventListener('pointerdown', onDrag);
+  cardWin = makeWindow({ host: card, el: () => card, drag: '.rc-hero, [data-drag]', get: () => S.pos, set: (g, done) => { S.pos = g; if (done) save(); }, small: () => S.fold, changed: grow });
   card.addEventListener('toggle', (e) => { const k = e.target.dataset?.keep || 'others'; if (e.target.matches('.rc-others') && S[k] !== e.target.open) { S[k] = e.target.open; save(); } }, true);
   document.addEventListener('click', (e) => {
     const s = e.target.closest?.('.rc-strip');
@@ -465,7 +461,7 @@ function start(c) {
     viewAt = readChat(chat).headAt === at ? null : at;
     person = null; panel = 'scene'; S.open = true; S.fold = false; save(); draw();
   });
-  addEventListener('resize', () => { place(card); applyZoom(); });
+  addEventListener('resize', () => { place(); mapWin?.place(); applyZoom(); });
   menuItem('fa-heart', 'Roshidere Companion', toggle);
   menuItem('fa-map-location-dot', 'Roshidere map', () => { view = compute(); if (!mapBox) openMap(); });
   const E = c.eventTypes || c.event_types || {};

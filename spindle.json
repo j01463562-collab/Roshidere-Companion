@@ -1,0 +1,12 @@
+{
+  "version": "1.2.0",
+  "name": "Roshidere Companion",
+  "identifier": "roshidere_companion",
+  "author": "Izzy",
+  "github": "https://github.com/j01463562-collab/Roshidere-Companion",
+  "homepage": "https://github.com/j01463562-collab/Roshidere-Companion",
+  "description": "Hearts, map and people for the Roshidere world card.",
+  "permissions": [],
+  "entry_frontend": "dist/frontend.js",
+  "frontend_assets_dir": "."
+}
